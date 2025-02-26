@@ -9,3 +9,4 @@ Penpot Desktop is an unofficial desktop application for Penpot, an open-source d
 ## Table of Contents
 1. [[Installation|Installation]]
 1. [[Self-Hosting|Self‐hosting]]
+1. [[Instances|Instances]]
