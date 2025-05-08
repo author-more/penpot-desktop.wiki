@@ -12,11 +12,11 @@ To self-host Penpot, follow the [official self-hosting instructions](https://pen
 1. Penpot Desktop will close the old tabs and connect to the newly configured Penpot instance.
 <div align="center"><img width="1095" alt="Penpot Desktop with Settings open and Instance set to http://localhost:9001/" src="https://github.com/user-attachments/assets/41346111-21f7-49e9-998d-a6ecb66c151a"></div>
 
-## Automated Setup
+## Instance Creator
 
 ⚠️ This feature is experimental. For production-critical work, please use [the manual setup guide](https://github.com/author-more/penpot-desktop/wiki/Self%E2%80%90hosting/#manual-setup).
 
-The Instance Creator provides an automated setup for local Penpot installation, based on the official Docker method for self-hosting Penpot. After you submit a short form, with an instance label and your preferences regarding analytics, Penpot Desktop will set up a local instance of Penpot on your machine. Once the instance is up and running, you will see it available in the app, communicated through an in-app notification and reflected in the user interface.
+The instance creator provides an automated setup for local Penpot installation, based on the official Docker method for self-hosting Penpot. After you submit a short form, with an instance label and your preferences regarding analytics, Penpot Desktop will set up a local instance of Penpot on your machine. Once the instance is up and running, you will see it available in the app, communicated through an in-app notification and reflected in the user interface.
 
 ### Creating a local Penpot instance with the instance creator
 
@@ -34,7 +34,7 @@ The Instance Creator provides an automated setup for local Penpot installation, 
     Described in the official configuration file:  
     > [“Telemetry. When enabled, a periodical process will send anonymous data about this instance. Telemetry data will enable us to learn how the application is used, based on real scenarios. If you want to help us, please leave it enabled. You can audit what data we send with the code available on Github."](https://github.com/penpot/penpot/blob/c2b13a6d5d89c05a5c0807f8f458923716a899d8/docker/images/docker-compose.yaml#L171-L174)
 
-    ### Advanced options
+    **Advanced options**
 
     **Enable elevated access**  
     When enabled, Docker commands will run as super user, with elevated privileges. The system will prompt you to allow these actions.
