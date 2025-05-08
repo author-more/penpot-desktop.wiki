@@ -1,11 +1,46 @@
 Penpot Desktop supports accessing custom instances of Penpot, you can run Penpot on your own server or computer and connect to it using Penpot Desktop.
 
+## Manual Setup
+
 To self-host Penpot, follow the [official self-hosting instructions](https://penpot.app/self-host). Once your own Penpot instance is up and running, connect to it using Penpot Desktop by entering the server URL in the application's settings.
 
-## Connecting Penpot Desktop to a custom Penpot instance
+### Connecting Penpot Desktop to a custom Penpot instance
 1. Set up a new Penpot instance following the [official self-hosting instructions](https://penpot.app/self-host).
 1. Note the server URL of your Penpot instance e.g. `http://localhost:9001/` (the default port in the official self-host Docker configuration).
 1. Open Penpot Desktop and go to `Settings` (the gear icon in the top left corner).
 1. Enter the server URL in the `Instance` field and click `Save`.
 1. Penpot Desktop will close the old tabs and connect to the newly configured Penpot instance.
 <div align="center"><img width="1095" alt="Penpot Desktop with Settings open and Instance set to http://localhost:9001/" src="https://github.com/user-attachments/assets/41346111-21f7-49e9-998d-a6ecb66c151a"></div>
+
+## Automated Setup
+
+⚠️ This feature is experimental. For production-critical work, please use [the manual setup guide](https://github.com/author-more/penpot-desktop/wiki/Self%E2%80%90hosting/#manual-setup).
+
+The Instance Creator provides an automated setup for local Penpot installation, based on the official Docker method for self-hosting Penpot. After you submit a short form, with an instance label and your preferences regarding analytics, Penpot Desktop will set up a local instance of Penpot on your machine. Once the instance is up and running, you will see it available in the app, communicated through an in-app notification and reflected in the user interface.
+
+### Creating a local Penpot instance with the instance creator
+
+1. Open Penpot Desktop. 
+1. Go to "Settings" by clicking the gear icon in the top left corner.
+1. Open the instance creator by clicking the "Create local instance" button (with the magic wand icon).
+1. Fill the installation form
+
+    **Label**  
+    A name assigned to the instance, used in Penpot Desktop as an easy-to-consume identifier. You can change this label later in the settings.
+
+    **Enable instance telemetry**  
+    Controls the instance's telemetry. 
+
+    Described in the official configuration file:  
+    > [“Telemetry. When enabled, a periodical process will send anonymous data about this instance. Telemetry data will enable us to learn how the application is used, based on real scenarios. If you want to help us, please leave it enabled. You can audit what data we send with the code available on Github."](https://github.com/penpot/penpot/blob/c2b13a6d5d89c05a5c0807f8f458923716a899d8/docker/images/docker-compose.yaml#L171-L174)
+
+    ### Advanced options
+
+    **Enable elevated access**  
+    When enabled, Docker commands will run as super user, with elevated privileges. The system will prompt you to allow these actions.
+
+1. Click "Create" and submit the form.
+
+   The process may take anywhere from a few seconds to a few minutes, depending on the availability of Docker images, your internet connection (for downloading images), and your computer's performance.
+
+<div align="center"><img width="1512" alt="Penpot Desktop with the instance creator dialog open. Instance creator features a form with label input, enable instance telemetry checkbox, and closed advanced options panel. The creator has two button, create and close." src="https://github.com/user-attachments/assets/2294e079-5276-4da3-8e34-3c1136ff984b" /></div>
