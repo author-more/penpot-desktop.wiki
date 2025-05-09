@@ -7,10 +7,15 @@ To self-host Penpot, follow the [official self-hosting instructions](https://pen
 ### Connecting Penpot Desktop to a custom Penpot instance
 1. Set up a new Penpot instance following the [official self-hosting instructions](https://penpot.app/self-host).
 1. Note the server URL of your Penpot instance e.g. `http://localhost:9001/` (the default port in the official self-host Docker configuration).
-1. Open Penpot Desktop and go to `Settings` (the gear icon in the top left corner).
-1. Enter the server URL in the `Instance` field and click `Save`.
-1. Penpot Desktop will close the old tabs and connect to the newly configured Penpot instance.
-<div align="center"><img width="1095" alt="Penpot Desktop with Settings open and Instance set to http://localhost:9001/" src="https://github.com/user-attachments/assets/41346111-21f7-49e9-998d-a6ecb66c151a"></div>
+1. Open Penpot Desktop and go to "Settings" (the gear icon in the top left corner).
+1. Click "Add instance." A new default instance will appear in the list of instances above, labelled `Official`, along with the address of the official Penpot SaaS instance.
+1. Click on the label `Official` and change the name of the instance (e.g., `Local`).
+1. Click on the address `https://design.penpot.app` and change it to the address of your instance from the previous step.
+1. Close the "Settings".
+1. Open the context menu of the "Add tab" button (by right-clicking).
+1. Click the optioned labelled like the newly added instance. A new tab with the local instance will open.
+
+<div align="center"><img width="1512" alt="Penpot Desktop with settings open and one of the instances set to Local and http://localhost:9001/" src="https://github.com/user-attachments/assets/30d76381-fde9-487b-b3d1-0a7cf676b689"></div>
 
 ## Instance Creator
 
