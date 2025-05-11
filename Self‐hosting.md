@@ -19,7 +19,9 @@ To self-host Penpot, follow the [official self-hosting instructions](https://pen
 
 ## Instance Creator
 
-⚠️ This feature is experimental. For production-critical work, please use [the manual setup guide](https://github.com/author-more/penpot-desktop/wiki/Self%E2%80%90hosting/#manual-setup).
+⚠️ This feature is **experimental**. For production-critical work, please use [the manual setup guide](https://github.com/author-more/penpot-desktop/wiki/Self%E2%80%90hosting/#manual-setup).
+
+🛡️ The instance creator does not support sandboxing. For more information on the technical limitations and considerations, please refer to the related issue, [#143](https://github.com/author-more/penpot-desktop/issues/143).
 
 The instance creator provides an automated setup for local Penpot installation, based on the official Docker method for self-hosting Penpot. After you submit a short form, with an instance label and your preferences regarding analytics, Penpot Desktop will set up a local instance of Penpot on your machine. Once the instance is up and running, you will see it available in the app, communicated through an in-app notification and reflected in the user interface.
 
